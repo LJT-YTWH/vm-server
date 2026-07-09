@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Runtime state files (auto-generated on startup)
+.vm-state.json
+.vm-config.json
+.vm-call-logs.json
+.vm-permissions.json
+.vm-ratelimits.json
+.daemon.pid
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Packaged releases
+*.zip
+.pack-tmp/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Keep workspace directory but ignore contents
+vm-workspace/*
+!vm-workspace/.gitkeep

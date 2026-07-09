@@ -1,0 +1,27 @@
+{
+  "name": "vm-server",
+  "version": "2.2.0",
+  "description": "NMT-Node.js Virtual Machine Server — a secure sandboxed code execution platform with daemon process, health monitoring, and Linux environment emulation.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node daemon.js",
+    "start:server": "node server.js",
+    "daemon": "node daemon.js",
+    "pack": "node pack.js"
+  },
+  "keywords": [
+    "vm",
+    "sandbox",
+    "nodejs",
+    "virtual-machine",
+    "code-execution",
+    "isolated-environment",
+    "daemon",
+    "worker-threads"
+  ],
+  "author": "LJT",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
