@@ -434,6 +434,12 @@ The MIT License was chosen as it is the de facto standard for the Node.js ecosys
 
 Issues and Pull Requests are welcome!
 
+## Code Generation
+
+本项目核心代码由 AI 生成，经人工审查和调试后发布。如发现潜在问题，欢迎提交 Issue。
+
+The core code of this project is AI-generated, then reviewed and debugged before release. If you spot any potential issues, please feel free to open an Issue.
+
 ## Disclaimer
 
 This software is provided "as is" without any warranties. The authors are not responsible for any damages or liabilities arising from the use of this software. The sandbox mechanism is not a complete security boundary — use at your own risk.
