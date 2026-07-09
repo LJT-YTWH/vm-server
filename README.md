@@ -3,7 +3,7 @@
 > 一个基于 Node.js 的沙箱化代码执行平台，集成了守护进程监控、自动恢复、Linux 环境伪装和全方位安全防护。
 
 <p align="center">
-  <strong>🇨🇳 <a href="#中文文档">中文文档</a> ｜  🇬🇧 <a href="#english-documentation">English Documentation</a></strong>
+  <strong><a href="#中文文档">中文文档</a> ｜  <a href="#english-documentation">English Documentation</a></strong>
 </p>
 
 ---
@@ -27,37 +27,37 @@
 
 ## 中文文档
 
-### 📋 项目简介
+### 项目简介
 
 VM Server（NMT-Node.js 虚拟主机）是一个功能完整的 Node.js 沙箱化代码执行平台。它允许用户通过 HTTP API 在隔离的虚拟机环境中执行 JavaScript 代码，同时提供了完善的监控、恢复和安全防护机制。
 
-### ✨ 功能特性
+### 功能特性
 
 #### 核心功能
-- 🖥️ **沙箱化代码执行** — 基于 Node.js `vm` 模块 + `worker_threads` 的双重隔离
-- 📁 **沙箱文件系统** — 独立的工作空间目录，支持文件读写、目录操作
-- 🌐 **网页浏览代理** — 内置 URL 抓取和关键词搜索功能
-- 🤖 **AI 对话中转** — SSE 流式响应的 AI 对话代理
-- 🔐 **加密操作** — SHA-256、HMAC、AES-256-CBC、Base64 等加密工具
+- **沙箱化代码执行** — 基于 Node.js `vm` 模块 + `worker_threads` 的双重隔离
+- **沙箱文件系统** — 独立的工作空间目录，支持文件读写、目录操作
+- **网页浏览代理** — 内置 URL 抓取和关键词搜索功能
+- **AI 对话中转** — SSE 流式响应的 AI 对话代理
+- **加密操作** — SHA-256、HMAC、AES-256-CBC、Base64 等加密工具
 
 #### 安全防护
-- 🛡️ **原型链硬化** — 冻结所有关键原型，防止原型链污染攻击
-- 🚫 **Function 构造函数禁用** — 阻止通过 `constructor` 链逃逸
-- 🕵️ **Linux 环境伪装** — 完整伪造 `/proc`、`/etc`、`/sys` 系统文件，隐藏真实宿主信息
-- 📊 **速率限制** — 可配置的 API 请求频率限制
-- 🔑 **角色权限系统** — 基于角色的访问控制（RBAC），支持自定义角色和权限
-- 🧹 **堆栈清理** — 自动清理错误堆栈中的真实路径信息
+- **原型链硬化** — 冻结所有关键原型，防止原型链污染攻击
+- **Function 构造函数禁用** — 阻止通过 `constructor` 链逃逸
+- **Linux 环境伪装** — 完整伪造 `/proc`、`/etc`、`/sys` 系统文件，隐藏真实宿主信息
+- **速率限制** — 可配置的 API 请求频率限制
+- **角色权限系统** — 基于角色的访问控制（RBAC），支持自定义角色和权限
+- **堆栈清理** — 自动清理错误堆栈中的真实路径信息
 
 #### 运维监控
-- 🔄 **守护进程** — 服务器崩溃自动重启（指数退避策略）
-- 💊 **虚拟机自动恢复** — 检测异常后自动重建虚拟机实例
-- 🐕 **看门狗** — 15 秒健康检查超时强制重启
-- 💾 **内存监控** — 服务器 + Worker 双重内存监控，OOM 自动终止
-- ❤️ **心跳检测** — Worker 线程心跳机制，挂死自动重启
-- 📝 **日志轮转** — 10MB/文件 × 5 个，自动轮转
-- 📋 **崩溃报告** — 自动记录崩溃信息并持久化存储
+- **守护进程** — 服务器崩溃自动重启（指数退避策略）
+- **虚拟机自动恢复** — 检测异常后自动重建虚拟机实例
+- **看门狗** — 15 秒健康检查超时强制重启
+- **内存监控** — 服务器 + Worker 双重内存监控，OOM 自动终止
+- **心跳检测** — Worker 线程心跳机制，挂死自动重启
+- **日志轮转** — 10MB/文件 × 5 个，自动轮转
+- **崩溃报告** — 自动记录崩溃信息并持久化存储
 
-### 🏗️ 架构设计
+### 架构设计
 
 ```
 ┌──────────────────────────────────────────────────────────┐
@@ -94,7 +94,7 @@ VM Server（NMT-Node.js 虚拟主机）是一个功能完整的 Node.js 沙箱�
 └──────────────────────────────────────────────────────────┘
 ```
 
-### 🚀 快速开始
+### 快速开始
 
 #### 环境要求
 - Node.js >= 16.0.0
@@ -133,7 +133,7 @@ bash start.sh logs      # 查看实时日志
 bash start.sh help      # 显示帮助信息
 ```
 
-### 📡 API 文档
+### API 文档
 
 访问 `http://localhost:3000/vm/docs` 获取完整的交互式 API 文档。
 
@@ -177,7 +177,7 @@ curl -X POST http://localhost:3000/vm/exec \
   -d '{"daima": "console.log(\"Hello from VM!\"); const x = 1 + 2; x;"}'
 ```
 
-### ⚙️ 配置说明
+### 配置说明
 
 #### 服务器配置 (`server.js`)
 
@@ -210,7 +210,7 @@ curl -X POST http://localhost:3000/vm/exec \
 | `MEMORY_THRESHOLD` | `512` | 内存警告阈值（MB） |
 | `MAX_LOG_SIZE` | `10MB` | 单个日志文件最大大小 |
 
-### 🔧 安全建议
+### 安全建议
 
 1. **修改默认密钥** — 将 `AUTH_KEY` 从 `qwerty` 修改为强随机密钥
 2. **替换 AI API 密钥** — 将 `CHAT_UPSTREAM_AUTH` 替换为你自己的 API 密钥
@@ -220,7 +220,7 @@ curl -X POST http://localhost:3000/vm/exec \
 6. **定期检查日志** — 关注 `logs/crash-reports.json` 中的异常报告
 7. **调整速率限制** — 根据实际使用场景调整速率限制参数
 
-### 📁 项目结构
+### 项目结构
 
 ```
 vm-server/
@@ -244,37 +244,37 @@ vm-server/
 
 ## English Documentation
 
-### 📋 Overview
+### Overview
 
 VM Server (NMT-Node.js Virtual Machine Host) is a full-featured Node.js sandboxed code execution platform. It allows users to execute JavaScript code in an isolated virtual machine environment via HTTP API, with comprehensive monitoring, recovery, and security mechanisms.
 
-### ✨ Features
+### Features
 
 #### Core Features
-- 🖥️ **Sandboxed Code Execution** — Dual isolation via Node.js `vm` module + `worker_threads`
-- 📁 **Sandboxed File System** — Independent workspace directory with file read/write and directory operations
-- 🌐 **Web Browsing Proxy** — Built-in URL fetching and keyword search
-- 🤖 **AI Chat Relay** — SSE streaming AI conversation proxy
-- 🔐 **Crypto Operations** — SHA-256, HMAC, AES-256-CBC, Base64 utilities
+- **Sandboxed Code Execution** — Dual isolation via Node.js `vm` module + `worker_threads`
+- **Sandboxed File System** — Independent workspace directory with file read/write and directory operations
+- **Web Browsing Proxy** — Built-in URL fetching and keyword search
+- **AI Chat Relay** — SSE streaming AI conversation proxy
+- **Crypto Operations** — SHA-256, HMAC, AES-256-CBC, Base64 utilities
 
 #### Security
-- 🛡️ **Prototype Hardening** — Freezes all critical prototypes to prevent prototype pollution
-- 🚫 **Function Constructor Blocking** — Prevents escape via `constructor` chain
-- 🕵️ **Linux Environment Emulation** — Fully emulates `/proc`, `/etc`, `/sys` system files to hide host info
-- 📊 **Rate Limiting** — Configurable API request frequency limits
-- 🔑 **Role-Based Access Control** — RBAC with custom roles and permissions
-- 🧹 **Stack Trace Sanitization** — Automatically cleans real paths from error stacks
+- **Prototype Hardening** — Freezes all critical prototypes to prevent prototype pollution
+- **Function Constructor Blocking** — Prevents escape via `constructor` chain
+- **Linux Environment Emulation** — Fully emulates `/proc`, `/etc`, `/sys` system files to hide host info
+- **Rate Limiting** — Configurable API request frequency limits
+- **Role-Based Access Control** — RBAC with custom roles and permissions
+- **Stack Trace Sanitization** — Automatically cleans real paths from error stacks
 
 #### Operations & Monitoring
-- 🔄 **Daemon Process** — Auto-restart on crash with exponential backoff
-- 💊 **VM Auto-Recovery** — Automatically rebuilds VM instance on anomaly detection
-- 🐕 **Watchdog** — Force restart on 15s health check timeout
-- 💾 **Memory Monitoring** — Dual server + Worker memory monitoring with OOM auto-kill
-- ❤️ **Heartbeat Detection** — Worker thread heartbeat with auto-restart on hang
-- 📝 **Log Rotation** — 10MB/file × 5 files, automatic rotation
-- 📋 **Crash Reporting** — Automatic crash info recording with persistent storage
+- **Daemon Process** — Auto-restart on crash with exponential backoff
+- **VM Auto-Recovery** — Automatically rebuilds VM instance on anomaly detection
+- **Watchdog** — Force restart on 15s health check timeout
+- **Memory Monitoring** — Dual server + Worker memory monitoring with OOM auto-kill
+- **Heartbeat Detection** — Worker thread heartbeat with auto-restart on hang
+- **Log Rotation** — 10MB/file × 5 files, automatic rotation
+- **Crash Reporting** — Automatic crash info recording with persistent storage
 
-### 🚀 Quick Start
+### Quick Start
 
 #### Prerequisites
 - Node.js >= 16.0.0
@@ -313,7 +313,7 @@ bash start.sh logs      # View real-time logs
 bash start.sh help      # Show help
 ```
 
-### 📡 API Documentation
+### API Documentation
 
 Visit `http://localhost:3000/vm/docs` for the full interactive API documentation.
 
@@ -357,7 +357,7 @@ curl -X POST http://localhost:3000/vm/exec \
   -d '{"daima": "console.log(\"Hello from VM!\"); const x = 1 + 2; x;"}'
 ```
 
-### ⚙️ Configuration
+### Configuration
 
 #### Server Configuration (`server.js`)
 
@@ -390,7 +390,7 @@ curl -X POST http://localhost:3000/vm/exec \
 | `MEMORY_THRESHOLD` | `512` | Memory warning threshold (MB) |
 | `MAX_LOG_SIZE` | `10MB` | Max single log file size |
 
-### 🔧 Security Recommendations
+### Security Recommendations
 
 1. **Change Default Key** — Replace `AUTH_KEY` from `qwerty` to a strong random key
 2. **Replace AI API Key** — Replace `CHAT_UPSTREAM_AUTH` with your own API key
@@ -400,7 +400,7 @@ curl -X POST http://localhost:3000/vm/exec \
 6. **Monitor Logs** — Watch `logs/crash-reports.json` for anomaly reports
 7. **Adjust Rate Limits** — Tune rate limiting parameters for your use case
 
-### 📁 Project Structure
+### Project Structure
 
 ```
 vm-server/
@@ -422,7 +422,7 @@ vm-server/
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
@@ -430,10 +430,10 @@ The MIT License was chosen as it is the de facto standard for the Node.js ecosys
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Issues and Pull Requests are welcome!
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This software is provided "as is" without any warranties. The authors are not responsible for any damages or liabilities arising from the use of this software. The sandbox mechanism is not a complete security boundary — use at your own risk.
